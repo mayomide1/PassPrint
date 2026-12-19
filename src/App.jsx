@@ -60,7 +60,7 @@ const App = () => {
 
             <div className="entry-fields">
               <div className="field field-grow">
-                <label htmlFor={`image-${entry.id}`}>Image URL</label>
+                <label htmlFor={`image-${entry.id}`}>Upload photo</label>
                 <input
                   type="file"
                   accept="image/*"
